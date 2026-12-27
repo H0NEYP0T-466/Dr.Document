@@ -1,19 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Dr. Document</title><desc id="desc">An editorial blueprint illustrating analysis of repository files by documentation agents, review, and output README and community documentation files.</desc>
-<rect width="1200" height="300" rx="12" fill="#e4edf6"/>
-<g fill="none" stroke="#b5c8dd" stroke-width="1"><path d="M0 30H1200M0 60H1200M0 90H1200M0 120H1200M0 150H1200M0 180H1200M0 210H1200M0 240H1200M0 270H1200M30 0V300M60 0V300M90 0V300M120 0V300M150 0V300M180 0V300M210 0V300M240 0V300M270 0V300M300 0V300M330 0V300M360 0V300M390 0V300M420 0V300M450 0V300M480 0V300M510 0V300M540 0V300M570 0V300M600 0V300M630 0V300M660 0V300M690 0V300M720 0V300M750 0V300M780 0V300M810 0V300M840 0V300M870 0V300M900 0V300M930 0V300M960 0V300M990 0V300M1020 0V300M1050 0V300M1080 0V300M1110 0V300M1140 0V300M1170 0V300"/></g>
-<path d="M0 0H1200V82H0Z" fill="#254965"/>
-<g font-family="sans-serif"><text x="600" y="50" text-anchor="middle" fill="#fff" font-size="46" font-weight="bold">Dr. Document</text><text x="600" y="73" text-anchor="middle" fill="#c4dce9" font-size="17">Multi-agent GitHub documentation generator</text></g>
-<g transform="translate(30 110)" font-family="monospace" font-size="16">
-<path d="M0 17V0H110L128 17H252V163H0Z" fill="#f8fbfe" stroke="#275676" stroke-width="2"/>
-<text x="15" y="42" font-weight="bold" fill="#275676">SOURCE REPOSITORY</text><path d="M16 54H233" stroke="#9eb7cc"/>
-<text x="15" y="80" fill="#355974">├ src/</text><text x="15" y="104" fill="#355974">├ backend/</text><text x="15" y="128" fill="#355974">├ package.json</text><text x="15" y="151" fill="#355974">└ …</text>
+<title id="title">Dr. Document</title><desc id="desc">An open documentation book glows above a dark surface, with an understated code-bracket engraving and paper pages.</desc>
+<defs><radialGradient id="light" cx="50%" cy="60%" r="56%"><stop stop-color="#445b72"/><stop offset="1" stop-color="#000"/></radialGradient><linearGradient id="leaf" x2="1" y2="0"><stop stop-color="#9aabb5"/><stop offset=".32" stop-color="#edf3f6"/><stop offset=".49" stop-color="#b0bec8"/><stop offset=".56" stop-color="#fff"/><stop offset="1" stop-color="#becbd3"/></linearGradient><linearGradient id="cover" x2="0" y2="1"><stop stop-color="#657b91"/><stop offset="1" stop-color="#26384a"/></linearGradient></defs>
+<rect width="1200" height="300" rx="16" fill="url(#light)"/>
+<g transform="translate(600 230)">
+<ellipse cy="46" rx="355" ry="32" fill="#000" opacity=".67"/>
+<path d="M-335-58Q-207-97 0-42 206-97 335-58L325 56Q150 16 0 63-150 16-325 56Z" fill="url(#cover)" stroke="#7e95ae" stroke-width="3"/>
+<path d="M-321-61Q-194-106 0-51 194-106 321-61L315 40Q161 5 0 50-160 5-315 40Z" fill="#99a9ba"/>
+<path d="M-315-70Q-190-120 0-57 190-120 315-70V30Q162-12 0 42-162-12-315 30Z" fill="url(#leaf)" stroke="#d9e3e9" stroke-width="2"/>
+<path d="M0-57V42" stroke="#708699" stroke-width="2"/>
+<path d="M-304-53Q-185-93-16-43M-304-39Q-185-79-16-29M-304-25Q-185-65-16-15M16-43Q185-93 304-53M16-29Q185-79 304-39M16-15Q185-65 304-25" stroke="#526878" stroke-width="2" fill="none" opacity=".38"/>
+<path d="M-144-40 -172-22 -144-4M-113-44 -130 0M-99-40 -71-22 -99-4" fill="none" stroke="#536d85" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54-8Q151-46 269-13M54 4Q153-30 269 0" stroke="#8c9fac" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M168 28V51L180 42 192 51V23" fill="#b9c4cf"/>
 </g>
-<g stroke="#275676" stroke-width="2.5" fill="none"><path d="M282 190H335V138H361M335 190V239H361M613 138H656V185H694M613 239H656V185M820 185H907V136H932M907 185V239H932"/><path d="M353 130 361 138 353 146M353 231 361 239 353 247M686 177 694 185 686 193M924 128 932 136 924 144M924 231 932 239 924 247"/></g>
-<g font-family="sans-serif" text-anchor="middle">
-<rect x="361" y="107" width="252" height="62" rx="8" fill="#f8fbfe" stroke="#275676" stroke-width="2"/><text x="487" y="133" fill="#244660" font-size="17" font-weight="bold">Code Reader</text><text x="487" y="153" fill="#44677f" font-size="15">Structure / dependencies</text>
-<rect x="361" y="208" width="252" height="62" rx="8" fill="#f8fbfe" stroke="#275676" stroke-width="2"/><text x="487" y="234" fill="#244660" font-size="17" font-weight="bold">Requirements Extractor</text><text x="487" y="254" fill="#44677f" font-size="15">Features / architecture</text>
-<path d="M757 115 820 153V216L757 254 694 216V153Z" fill="#d5a960" stroke="#275676" stroke-width="2"/><path d="M738 161 752 175 777 149" stroke="#254965" stroke-width="4" fill="none"/><text x="757" y="196" fill="#263e51" font-size="17" font-weight="bold">Review</text><text x="757" y="215" fill="#263e51" font-size="13">Manager / final</text>
-<path d="M932 106H1146L1173 133V169H932Z" fill="#fff" stroke="#275676" stroke-width="2"/><path d="M1146 106V133H1173" fill="#bdd0e4" stroke="#275676"/><text x="1047" y="145" font-size="20" font-weight="bold" fill="#254965">README.md</text>
-<path d="M932 208H1146L1173 235V272H932Z" fill="#fff" stroke="#275676" stroke-width="2"/><path d="M1146 208V235H1173" fill="#bdd0e4" stroke="#275676"/><text x="1051" y="238" font-size="16" font-weight="bold" fill="#254965">Community docs</text><text x="1051" y="259" font-size="13" fill="#44677f">LICENSE · SECURITY · more</text>
-</g></svg>
+<text x="600" y="89" text-anchor="middle" font-family="Georgia,serif" font-size="78" font-weight="bold" letter-spacing="-2" fill="#f7f9fd">Dr. Document</text>
+<text x="600" y="124" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#c1d0de">Turn a codebase into documentation.</text>
+</svg>
