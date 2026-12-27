@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Dr. Document — Repository analysis • AI documentation">
+</p>
+
 # Dr. Document - AI-Powered GitHub Documentation Generator
 
 Dr. Document is a sophisticated AI-powered GitHub documentation generator that leverages a multi-agent system to automatically analyze repositories and generate comprehensive, professional documentation. Built with a modern tech stack combining FastAPI for the backend and React with TypeScript for the frontend, this project provides real-time monitoring and intelligent automation for open-source project documentation.
