@@ -1,18 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Dr. Document</title><desc id="desc">An open documentation book glows above a dark surface, with an understated code-bracket engraving and paper pages.</desc>
-<defs><radialGradient id="light" cx="50%" cy="60%" r="56%"><stop stop-color="#445b72"/><stop offset="1" stop-color="#000"/></radialGradient><linearGradient id="leaf" x2="1" y2="0"><stop stop-color="#9aabb5"/><stop offset=".32" stop-color="#edf3f6"/><stop offset=".49" stop-color="#b0bec8"/><stop offset=".56" stop-color="#fff"/><stop offset="1" stop-color="#becbd3"/></linearGradient><linearGradient id="cover" x2="0" y2="1"><stop stop-color="#657b91"/><stop offset="1" stop-color="#26384a"/></linearGradient></defs>
-<rect width="1200" height="300" rx="16" fill="url(#light)"/>
-<g transform="translate(600 230)">
-<ellipse cy="46" rx="355" ry="32" fill="#000" opacity=".67"/>
-<path d="M-335-58Q-207-97 0-42 206-97 335-58L325 56Q150 16 0 63-150 16-325 56Z" fill="url(#cover)" stroke="#7e95ae" stroke-width="3"/>
-<path d="M-321-61Q-194-106 0-51 194-106 321-61L315 40Q161 5 0 50-160 5-315 40Z" fill="#99a9ba"/>
-<path d="M-315-70Q-190-120 0-57 190-120 315-70V30Q162-12 0 42-162-12-315 30Z" fill="url(#leaf)" stroke="#d9e3e9" stroke-width="2"/>
-<path d="M0-57V42" stroke="#708699" stroke-width="2"/>
-<path d="M-304-53Q-185-93-16-43M-304-39Q-185-79-16-29M-304-25Q-185-65-16-15M16-43Q185-93 304-53M16-29Q185-79 304-39M16-15Q185-65 304-25" stroke="#526878" stroke-width="2" fill="none" opacity=".38"/>
-<path d="M-144-40 -172-22 -144-4M-113-44 -130 0M-99-40 -71-22 -99-4" fill="none" stroke="#536d85" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M54-8Q151-46 269-13M54 4Q153-30 269 0" stroke="#8c9fac" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-<path d="M168 28V51L180 42 192 51V23" fill="#b9c4cf"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>Dr. Document</title><desc>A repository tree opens into a README and community documents.</desc>
+<path fill="#e1f4ef" d="M0 0H1200V300H0Z"/>
+<g font-family="Arial,sans-serif" fill="#113c40">
+<text x="42" y="148" font-weight="bold" font-size="91" letter-spacing="-4">Dr. Document</text>
+<text x="49" y="206" font-size="32">GitHub documentation generator</text>
+<path d="M681 60v159h87m-87-72h87" stroke="#227d72" stroke-width="7" fill="none"/>
+<path fill="#f7a84e" d="M651 43h38l12 10h30v42h-80zM740 121h34l12 10h30v42h-76zM740 193h34l12 10h30v42h-76z"/>
+<g stroke="#113c40" stroke-width="5">
+<path fill="#48b09f" d="M891 39h218v207H891z" transform="rotate(9 1000 150)"/>
+<path fill="white" d="M863 43h216v222H863z"/>
 </g>
-<text x="600" y="89" text-anchor="middle" font-family="Georgia,serif" font-size="78" font-weight="bold" letter-spacing="-2" fill="#f7f9fd">Dr. Document</text>
-<text x="600" y="124" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#c1d0de">Turn a codebase into documentation.</text>
-</svg>
+<text x="882" y="102" font-size="35" font-weight="bold">README</text>
+<path stroke="#227d72" stroke-width="9" d="M883 128h174m-174 26h146m-146 26h160"/>
+<path stroke="#113c40" stroke-width="6" d="M883 224h47l9-17 12 32 17-43 12 28h76" fill="none"/>
+</g></svg>
